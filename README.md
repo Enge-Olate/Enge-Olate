@@ -42,7 +42,7 @@ Aqui estão alguns dos meus projetos em destaque:
   * **Back-End:** Explorador de arquiteturas de servidor e base de dados.
   * **Full-Stack:** Integração completa de aplicações (ponta a ponta).
   * **IoT:** Criação de soluções inteligentes e conectadas.
-  * **Operação/máquinas:** Operar máquinas.
+  * **Operação/Máquinas:** Operar máquinas.
    
 ---
 
